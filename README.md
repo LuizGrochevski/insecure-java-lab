@@ -33,6 +33,10 @@ javasast-rs --path insecure-java-lab
 
 Deve retornar 25 findings cobrindo as 12 regras do javasast-rs.
 
+## 🔁 CI + GitHub Code Scanning
+
+A cada push, o workflow [`javasast.yml`](.github/workflows/javasast.yml) compila o javasast-rs, escaneia este repositório e envia o relatório **SARIF 2.1.0** para o GitHub Code Scanning. Os findings aparecem como alertas na aba **Security → Code scanning**, apontando arquivo e linha de cada vulnerabilidade.
+
 ## 🎯 Objetivo
 
 Servir como:
